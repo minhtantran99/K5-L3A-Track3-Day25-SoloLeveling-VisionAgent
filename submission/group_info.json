@@ -1,9 +1,10 @@
 {
-  "group_name": "TODO",
+  "group_name": "SoloLeveling",
   "members": [
-    {"name": "TODO", "student_id": "TODO", "role": "Infra & Sweep Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Data & Probe Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Core Pipeline Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Stress Test & QA Lead"}
+    {
+      "name": "Trần Minh Tân",
+      "student_id": "2A20260388",
+      "role": "Infra & Sweep Lead, Data & Probe Lead, Core Pipeline Lead, Stress Test & QA Lead"
+    }
   ]
 }

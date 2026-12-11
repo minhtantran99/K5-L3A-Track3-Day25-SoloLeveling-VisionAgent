@@ -1,7 +1,7 @@
 # Lab 25 — Báo cáo nhóm: Decision-with-Region Evidence (Qwen3-VL-4B host trên Colab T4)
 
-**Nhóm:** TODO (khớp `group_name` trong group_info.json)  
-**Model & hạ tầng:** TODO (vd: `Qwen/Qwen3-VL-4B-Instruct`, 4-bit NF4, Colab T4, ngrok)  
+**Nhóm:** SoloLeveling (`K5-L3A`)  
+**Model & hạ tầng:** `Qwen/Qwen3-VL-4B-Instruct`, 4-bit NF4, Colab T4, ngrok  
 
 > Gợi ý: chạy `python src/run_lab.py report` để sinh `outputs/metrics_auto.md`, rồi copy bảng số vào các mục bên dưới.
 > Script chấm của TA tự tính lại mọi metric từ file — số trong báo cáo phải khớp. Dòng có chữ TODO không được tính.
@@ -12,10 +12,7 @@
 
 | Thành viên | MSSV | Vai trò | Đóng góp chính |
 |---|---|---|---|
-| TODO | TODO | Infra & Sweep Lead | TODO |
-| TODO | TODO | Data & Probe Lead | TODO |
-| TODO | TODO | Core Pipeline Lead | TODO |
-| TODO | TODO | Stress Test & QA Lead | TODO |
+| Trần Minh Tân | 2A20260388 | Solo (Infra & Sweep, Data & Probe, Core Pipeline, Stress Test & QA) | Toàn bộ bài lab (nhóm 1 người): code `src/lab25/` + `converter.py`, dataset BYOD, host Colab T4, chạy pipeline và viết báo cáo |
 
 ## 1. Dataset (BYOD)
 
